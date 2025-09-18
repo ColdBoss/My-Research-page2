@@ -1,0 +1,38 @@
+
+
+body {
+    background-color:WhiteSmoke;
+}
+
+header {
+    padding: 20px;
+    text-align:center;
+}
+
+img.logo {
+    background-color:whitesmoke;
+    padding: 5px;
+}
+
+img {
+    position:absolute;
+    top:20px;
+    left: 80px;
+    max-width: 20%;
+    height: 5%;
+    margin-top: 10px;
+    border-radius: 10px;
+    
+}
+
+h1 {
+    color:darkslategrey;
+}
+
+h2 {
+    color:#333333;
+}
+
+p {
+    color:darkgrey;
+}
